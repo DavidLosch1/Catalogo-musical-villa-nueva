@@ -1,0 +1,25 @@
+{
+  "schema": 2,
+  "version": 3,
+  "total": 98,
+  "catalogos": [
+    {
+      "categoria": "Coritos",
+      "archivo": "coritos.json",
+      "version": 2,
+      "total": 98
+    },
+    {
+      "categoria": "Himnos",
+      "archivo": "himnos.json",
+      "version": 0,
+      "total": 0
+    },
+    {
+      "categoria": "Cantos",
+      "archivo": "cantos.json",
+      "version": 0,
+      "total": 0
+    }
+  ]
+}
